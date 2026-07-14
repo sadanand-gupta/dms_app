@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Background rounded rectangle -->
+  <rect x="0" y="0" width="1024" height="1024" rx="224" ry="224" fill="#1B4D8E"/>
+
+  <!-- Subtle diagonal pattern -->
+  <defs>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="80" y2="80" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1024" height="1024" rx="224" ry="224" fill="url(#grid)"/>
+
+  <!-- Accent circle top-right -->
+  <circle cx="820" cy="200" r="100" fill="rgba(255,255,255,0.05)"/>
+
+  <!-- Accent circle bottom-left -->
+  <circle cx="200" cy="820" r="70" fill="rgba(255,255,255,0.05)"/>
+
+  <!-- Graduation cap icon -->
+  <!-- Cap base (square rotated) -->
+  <polygon points="512,250 680,340 512,430 344,340" fill="rgba(255,255,255,0.85)"/>
+  <!-- Cap top -->
+  <polygon points="512,220 700,318 512,416 324,318" fill="rgba(255,255,255,0.9)" stroke="rgba(255,255,255,0.95)" stroke-width="2"/>
+  <!-- Tassel line -->
+  <line x1="680" y1="340" x2="680" y2="430" stroke="rgba(255,255,255,0.7)" stroke-width="4"/>
+  <!-- Tassel circle -->
+  <circle cx="680" cy="440" r="12" fill="rgba(255,255,255,0.7)"/>
+  <!-- Cap sides -->
+  <path d="M400,370 L400,460 Q512,520 624,460 L624,370" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="3"/>
+
+  <!-- DMS Text -->
+  <text x="512" y="620" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="200" fill="white" text-anchor="middle" letter-spacing="10">DMS</text>
+
+  <!-- Separator line -->
+  <rect x="370" y="660" width="284" height="3" rx="2" fill="rgba(255,255,255,0.4)"/>
+
+  <!-- EDUCATION subtitle -->
+  <text x="512" y="730" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="52" fill="rgba(255,255,255,0.5)" text-anchor="middle" letter-spacing="12">EDUCATION</text>
+</svg>

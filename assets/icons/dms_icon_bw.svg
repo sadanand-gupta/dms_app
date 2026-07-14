@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Background rounded rectangle - white -->
+  <rect x="0" y="0" width="1024" height="1024" rx="224" ry="224" fill="#FFFFFF"/>
+
+  <!-- Border -->
+  <rect x="4" y="4" width="1016" height="1016" rx="222" ry="222" fill="none" stroke="#000000" stroke-width="8"/>
+
+  <!-- Subtle diagonal pattern -->
+  <defs>
+    <pattern id="gridbw" width="80" height="80" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="80" y2="80" stroke="rgba(0,0,0,0.03)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1024" height="1024" rx="224" ry="224" fill="url(#gridbw)"/>
+
+  <!-- Graduation cap icon -->
+  <polygon points="512,220 700,318 512,416 324,318" fill="#000000" fill-opacity="0.85"/>
+  <!-- Tassel line -->
+  <line x1="680" y1="340" x2="680" y2="430" stroke="#000000" stroke-opacity="0.6" stroke-width="4"/>
+  <!-- Tassel circle -->
+  <circle cx="680" cy="440" r="12" fill="#000000" fill-opacity="0.6"/>
+  <!-- Cap sides -->
+  <path d="M400,370 L400,460 Q512,520 624,460 L624,370" fill="none" stroke="rgba(0,0,0,0.4)" stroke-width="3"/>
+
+  <!-- DMS Text -->
+  <text x="512" y="620" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="200" fill="#000000" text-anchor="middle" letter-spacing="10">DMS</text>
+
+  <!-- Separator line -->
+  <rect x="370" y="660" width="284" height="3" rx="2" fill="rgba(0,0,0,0.3)"/>
+
+  <!-- EDUCATION subtitle -->
+  <text x="512" y="730" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="52" fill="rgba(0,0,0,0.4)" text-anchor="middle" letter-spacing="12">EDUCATION</text>
+</svg>
